@@ -36,7 +36,7 @@
     "@cloudamqp/amqp-client": "^3.1.1",
     "buffer": "^6.0.3",
     "concurrently": "^9.2.5",
-    "jsdom": "^23.0.0",
+    "jsdom": "^31.3.0",
     "ws": "^8.23.1"
   }
 }
